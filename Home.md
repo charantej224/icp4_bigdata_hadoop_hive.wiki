@@ -1,5 +1,5 @@
 Welcome to the icp4_bigdata_hadoop_hive wiki!
-Problem Statement:  
+**Problem Statement1:  **
 Question1: In real life what is the total amount of petrol in volume sold by every distributor?  
 ![](https://github.com/charantej224/icp4_bigdata_hadoop_hive/blob/master/images/1_Question1.JPG)  
 ![](https://github.com/charantej224/icp4_bigdata_hadoop_hive/blob/master/images/1_Question1_2.JPG)  
@@ -13,7 +13,7 @@ Question4: List all distributors who have this difference, along with the year a
 ![](https://github.com/charantej224/icp4_bigdata_hadoop_hive/blob/master/images/1_Question4.JPG)  
 ![](https://github.com/charantej224/icp4_bigdata_hadoop_hive/blob/master/images/1_Question4_2.JPG)  
 
-Problem Statement:  
+**Problem Statement2:  **
 Question1: Using the dataset list the total number of medals won by each country in swimming.  
 ![](https://github.com/charantej224/icp4_bigdata_hadoop_hive/blob/master/images/2_Question1.JPG)  
 ![](https://github.com/charantej224/icp4_bigdata_hadoop_hive/blob/master/images/2_Question1_2.JPG)  
@@ -30,7 +30,7 @@ Question5: Which country got medals for Shooting, year wise classification?
 ![](https://github.com/charantej224/icp4_bigdata_hadoop_hive/blob/master/images/2_Question5.JPG)  
 ![](https://github.com/charantej224/icp4_bigdata_hadoop_hive/blob/master/images/2_Question5_2.JPG)  
 
-Problem Statement:  
+**Problem Statement3:  **
 Question1: Create 3 tables called movies, ratings and users. Load the data into tables.  
 ![](https://github.com/charantej224/icp4_bigdata_hadoop_hive/blob/master/images/3_Question1.JPG)  
 Question2: For movies table:List all movies with genre of movie is “Action” and “Drama”  
